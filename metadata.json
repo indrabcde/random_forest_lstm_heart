@@ -1,0 +1,6 @@
+{
+  "name": "KardioML: Prediksi Risiko Jantung (Random Forest & LSTM)",
+  "description": "Program Python dan workbench analitik klinis untuk prediksi risiko penyakit jantung menggunakan Random Forest dan LSTM pada dataset pasien.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
